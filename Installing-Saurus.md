@@ -4,4 +4,4 @@
 
 - Install Saurus in `<directory>` with Saurus CLI
 
-      $ saurus create <directory>
+      $ git clone --recursive https://github.com/saurusmc/create-saurus <directory>
