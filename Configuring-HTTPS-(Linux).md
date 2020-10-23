@@ -9,3 +9,5 @@
 - Try HTTPS with `ssltest.ts` (modify port and certificates location before)
 
       $ deno run --allow-net ssltest.ts
+
+- You can now modify your `start.ts` with the certificates location
