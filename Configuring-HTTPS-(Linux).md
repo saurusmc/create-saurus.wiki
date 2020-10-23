@@ -2,9 +2,19 @@
 
       $ sudo apt install certbot
 
-- Generate SSL certificates (preferably using DNS challenge)
+- Generate SSL certificates
 
-      $ sudo certbot certonly --manual --preferred-challenges dns
+      $ sudo certbot certonly --standalone
+
+- Follow instructions: enter your email, your domain name, say yes
+
+```
+IMPORTANT NOTES:
+ - Congratulations! Your certificate and chain have been saved at:
+   /etc/letsencrypt/live/sunship.tk/fullchain.pem
+   Your key file has been saved at:
+   /etc/letsencrypt/live/sunship.tk/privkey.pem
+```
 
 - Try HTTPS with `test/https.ts` (modify port and certificates location before)
 
