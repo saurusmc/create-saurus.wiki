@@ -2,6 +2,6 @@
 
       $ deno install -r -fA --unstable -n saurus https://raw.githubusercontent.com/saurusmc/saurus-cli/master/mod.ts
 
-- Install Saurus in `<directory>` with Saurus CLI
+- Install Saurus in `<directory>`
 
       $ git clone --recursive https://github.com/saurusmc/create-saurus <directory>
