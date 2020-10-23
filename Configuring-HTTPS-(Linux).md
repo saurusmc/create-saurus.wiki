@@ -2,7 +2,7 @@
 
       $ sudo apt install certbot
 
-- Generate SSL certificates
+- Generate certificates
 
       $ sudo certbot certonly --standalone
 
