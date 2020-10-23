@@ -6,7 +6,7 @@
 
       $ sudo certbot certonly --manual --preferred-challenges dns
 
-- Try HTTPS with `ssltest.ts` (modify port and certificates location before)
+- Try HTTPS with `test/https.ts` (modify port and certificates location before)
 
       $ deno run --allow-net test/https.ts
 
