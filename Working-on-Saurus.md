@@ -8,7 +8,7 @@ Theses steps will allow you have a local folder of Saurus where you can hack on 
 
       $ git submodule add https://github.com/saurusmc/saurus saurus
 
-- Redirect the `saurus/` import in your `imports.json` to your local folder
+- In your `imports.json` file, redirect the `saurus/` import to your local folder
 
     ```json
     "saurus/": "./saurus/",
