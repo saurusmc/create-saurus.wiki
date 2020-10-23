@@ -14,4 +14,8 @@ Theses steps will allow you have a local folder of Saurus where you can hack on 
     "saurus/": "./saurus/",
     ```
 
+- Reload imports
+
+      $ saurus reload
+
 - You can now hack on Saurus!
