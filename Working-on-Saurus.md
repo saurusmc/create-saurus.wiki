@@ -11,7 +11,7 @@ Theses steps will allow you have a local folder of Saurus where you can hack on 
 - In your `imports.json` file, redirect the `saurus/` import to your local folder
 
     ```json
-    "saurus/": "./saurus/",
+    "saurus/": "./saurus/src/",
     ```
 
 - Reload imports
