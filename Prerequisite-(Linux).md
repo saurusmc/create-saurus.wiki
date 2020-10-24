@@ -14,5 +14,5 @@
 
 - Add Deno to your PATH in `.bashrc`
 
-      $ echo "export DENO_INSTALL=\"~/.deno\"" >> ~/.bashrc
+      $ echo "export DENO_INSTALL=\"\$HOME/.deno\"" >> ~/.bashrc
       $ echo "export PATH=\"\$DENO_INSTALL/bin:\$PATH\"" >> ~/.bashrc
