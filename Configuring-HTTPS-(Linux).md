@@ -16,7 +16,7 @@ IMPORTANT NOTES:
    /etc/letsencrypt/live/sunship.tk/privkey.pem
 ```
 
-- Try HTTPS with `test/https.ts`, modify port and certificates location (don't forget to open the port)
+- Try HTTPS with `test/https.ts`, modify port and certificates location (don't forget to open the port!)
 
       $ deno run --allow-net test/https.ts
 
