@@ -23,6 +23,7 @@ IMPORTANT NOTES:
 - You can now modify your `start.ts` with the certificates location
 
     ```typescript
+    // Example
     const saurus = new Saurus({
       port: 8443,
       certFile: "/etc/letsencrypt/live/sunship.tk/fullchain.pem",
