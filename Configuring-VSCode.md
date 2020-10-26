@@ -8,6 +8,6 @@
 
 - Click the settings icon, choose `Extension Settings`, then select the tab `Workspace`
 
-- Activate `Enable`, `Unstable`, `Lint`
+- Activate `Enable`, `Unstable`, `Lint`, `Import_intellisense_autodiscovery`
 
 - On `Import_map`, enter `imports.json`
