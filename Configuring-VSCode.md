@@ -1,6 +1,6 @@
 - Install [VSCode](https://code.visualstudio.com/)
 
-- **Open your folder locally or remotely using SSH**
+- **Open your Saurus folder locally or remotely using SSH**
 
 - Download [VSCode-Deno](https://marketplace.visualstudio.com/items?itemName=denoland.vscode-deno)
 
