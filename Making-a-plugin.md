@@ -1,4 +1,4 @@
-### Creating a plugin
+### Create a new plugin
 
 Once you get familiarized with the `start.ts` syntax, you can develop you own plugins in the `plugins` folder.
 
