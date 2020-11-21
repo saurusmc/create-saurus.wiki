@@ -11,8 +11,6 @@ Once you get familiarized with the `start.ts` syntax, you can develop you own pl
 
 Saurus uses [Mutevents](https://github.com/hazae41/mutevents) for events propagation, it allows async, typed, cancellable, and promiseable events
 
-For detailled explanation of events, you can read the [Mutevents documentation](https://github.com/hazae41/mutevents)
-
 - [Using console commands](https://github.com/saurusmc/create-saurus/wiki/Using-console-commands)
 - [Using Players](https://github.com/saurusmc/create-saurus/wiki/Using-Players)
 
