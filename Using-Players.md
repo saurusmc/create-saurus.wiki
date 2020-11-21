@@ -8,11 +8,11 @@ To get a connected player you can use
 - or `get(PlayerInfo)` to retrieve either by name or uuid
 
 ```typescript
-const player: Player = server.players.names.get("Steve")
+const player = server.players.names.get("Steve")
 ```
 
 ```typescript
-const player: Player = server.players.uuids.get("f9f4f96d-cc0d-426d-a869-2c429e453bff")
+const player = server.players.uuids.get("f9f4f96d-cc0d-426d-a869-2c429e453bff")
 ```
 
 ```typescript
@@ -21,7 +21,7 @@ const pinfo: PlayerInfo = {
   uuid: "f9f4f96d-cc0d-426d-a869-2c429e453bff"
 }
 
-const player: Player = server.players.get(pinfo)
+const player = server.players.get(pinfo)
 ```
 
 ### Events
