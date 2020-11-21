@@ -13,7 +13,7 @@ Saurus uses [Mutevents](https://github.com/hazae41/mutevents) for events propaga
 
 For detailled explanation of events, you can read the [Mutevents documentation](https://github.com/hazae41/mutevents)
 
-[Using console commands](https://github.com/saurusmc/create-saurus/wiki/Using-console-commands)
+- [Using console commands](https://github.com/saurusmc/create-saurus/wiki/Using-console-commands)
 
 ### Publish your plugin
 
