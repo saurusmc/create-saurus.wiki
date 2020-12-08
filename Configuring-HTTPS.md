@@ -10,7 +10,7 @@ This solution is the best if you have a domain name and a dedicated Linux server
 
       $ sudo apt install certbot
 
-- Open port 80 if it is closed
+- **Open port 80 if it is closed**
 
 - Generate certificates
 
