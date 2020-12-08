@@ -1,7 +1,3 @@
-- Install [VSCode](https://code.visualstudio.com/)
-
 - Download [VSCode-Deno](https://marketplace.visualstudio.com/items?itemName=denoland.vscode-deno)
 
   ![](https://i.gyazo.com/9e2f529a5f1f57cb3dca1a981c4cf2f3.png)
-
-- That's it!
