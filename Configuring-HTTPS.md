@@ -21,12 +21,18 @@ This solution is the best if you have a domain name and a dedicated Linux server
 ```
 IMPORTANT NOTES:
  - Congratulations! Your certificate and chain have been saved at:
-   /etc/letsencrypt/live/sunship.tk/fullchain.pem
+   /etc/letsencrypt/live/<hostname>/fullchain.pem
    Your key file has been saved at:
-   /etc/letsencrypt/live/sunship.tk/privkey.pem
+   /etc/letsencrypt/live/<hostname>/privkey.pem
 ```
 
-- Try HTTPS with `test/https.ts`: modify the port and certificates location (don't forget to open the port!)
+- Copy your certificates to a `ssl` folder in your Saurus installation (and do it each time you renew them)
+
+      $ mkdir ssl
+      $ sudo cp /etc/letsencrypt/live/<hostname>/fullchain.pem ssl/fullchain.pem
+      $ sudo cp /etc/letsencrypt/live/<hostname>/privkey.pem ssl/privkey.pem
+
+- Try HTTPS with `test/https.ts`: modify the port if you want (don't forget to open it!)
 
       $ deno run --allow-net test/https.ts
 
