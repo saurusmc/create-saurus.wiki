@@ -29,8 +29,12 @@ IMPORTANT NOTES:
 - Copy your certificates to a `ssl` folder in your Saurus installation (and do it each time you renew them)
 
       $ mkdir ssl
-      $ sudo cp /etc/letsencrypt/live/<hostname>/fullchain.pem ssl/fullchain.pem
-      $ sudo cp /etc/letsencrypt/live/<hostname>/privkey.pem ssl/privkey.pem
+      $ sudo cp /etc/letsencrypt/live/<hostname>/fullchain.pem ssl
+      $ sudo cp /etc/letsencrypt/live/<hostname>/privkey.pem ssl
+
+- Ensure you own and have read permision on `ssl`
+
+      $ sudo chown -R <username> ssl
 
 - Try HTTPS with `test/https.ts`: modify the port if you want (don't forget to open it!)
 
